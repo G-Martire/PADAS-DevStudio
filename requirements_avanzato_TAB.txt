@@ -1,0 +1,6 @@
+numpy==2.5.4
+pandas==3.0.6
+PyQt6==6.11.0
+pyqt6_sip==13.11.1
+
+pyinstaller>=6.0.0
