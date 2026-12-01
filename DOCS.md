@@ -107,14 +107,14 @@ tabelle/
 ```
 
 ## 🏛️ Architectural Philosophy and Design Principles
-Anti-Monolithic Modular Design
-The project intentionally avoids single-file monolithic scripts. As features grow, responsibilities are organized into focused domain subpackages (engine, ui/comandi/ide, ui/grid, ui/menu, ui/sidebar), separating calculation logic, UI views, controllers, and commands.
 
-## Key Benefits
-Maintainability and Clean Architecture: Isolating responsibilities into dedicated folders (engine/, ui/comandi/, ui/grid/, ui/menu/, ui/sidebar/) keeps the codebase easier to read and navigate.
+### Anti-Monolithic Modular Design
 
-Resource Efficiency: Splitting features into targeted modules supports selective loading and avoids bloating a single file.
+The project intentionally avoids single-file monolithic scripts. As features grow, responsibilities are organized into focused domain subpackages (`engine`, `ui/comandi/ide`, `ui/grid`, `ui/menu`, `ui/sidebar`), separating calculation logic, UI views, controllers, and commands.
 
-AI-Assisted Workflow Optimization: Smaller, focused files keep context clear and reduce token overhead when iterating on specific features with LLMs.
+### Key Benefits
 
-Team Collaboration: Clear module boundaries reduce merge conflicts and make it easier to work on isolated features without touching core files unnecessarily.
+- **Maintainability and Clean Architecture:** Isolating responsibilities into dedicated folders (`engine/`, `ui/comandi/`, `ui/grid/`, `ui/menu/`, `ui/sidebar/`) keeps the codebase easier to read and navigate.
+- **Resource Efficiency:** Splitting features into targeted modules supports selective loading and avoids bloating a single file.
+- **AI-Assisted Workflow Optimization:** Smaller, focused files keep context clear and reduce token overhead when iterating on specific features with LLMs.
+- **Team Collaboration:** Clear module boundaries reduce merge conflicts and make it easier to work on isolated features without touching core files unnecessarily.
