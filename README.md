@@ -36,7 +36,7 @@ For a detailed module breakdown, directory structure, and design principles, see
 ### Developer Setup
 
 ```bash
-git clone [https://github.com/G-Martire/PADAS-DevStudio.git](https://github.com/G-Martire/PADAS-DevStudio.git)
+git clone https://github.com/G-Martire/PADAS-DevStudio.git
 cd PADAS-DevStudio
 python -m venv .venv
 # Windows:
@@ -45,13 +45,12 @@ python -m venv .venv
 # source .venv/bin/activate
 pip install -r requirements.txt
 python tabelle/tabelle.py
+```
 
-🔮 Roadmap & Future Developments
-Formula & Logic Engine: Expand supported functions, error diagnostics, and evaluation ergonomics.
+## 🔮 Roadmap & Future Developments
+- **Formula & Logic Engine:** Expand supported functions, error diagnostics, and evaluation ergonomics.
+- **Relationship & Dependency Views:** Deepen visual mapping and inspection of cell/formula dependencies.
+- **Workflow & Automation Integrations:** Connect spreadsheet/IDE workflows with external data sources and automation pipelines.
 
-Relationship & Dependency Views: Deepen visual mapping and inspection of cell/formula dependencies.
-
-Workflow & Automation Integrations: Connect spreadsheet/IDE workflows with external data sources and automation pipelines.
-
-📄 License
+# 📄 License
 This project is licensed under the MIT License — see the LICENSE file for details.
